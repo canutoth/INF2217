@@ -1,0 +1,41 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Theorem for q1
+% SZS output start Proof for q1
+1. ~coz_culpado => gov_culpada [input(axiom)]
+2. (mor_culpado | gov_culpada) & ~(mor_culpado & gov_culpada) [input(axiom)]
+3. mor_culpado [input(axiom)]
+4. coz_culpado & mor_culpado & ~gov_culpada [input(conjecture)]
+5. ~(coz_culpado & mor_culpado & ~gov_culpada) [negated conjecture 4]
+6. gov_culpada | coz_culpado [ennf transformation 1]
+7. (mor_culpado | gov_culpada) & (~mor_culpado | ~gov_culpada) [ennf transformation 2]
+8. ~coz_culpado | ~mor_culpado | gov_culpada [ennf transformation 5]
+9. gov_culpada | coz_culpado [cnf transformation 6]
+10. ~mor_culpado | ~gov_culpada [cnf transformation 7]
+12. mor_culpado [cnf transformation 3]
+13. ~coz_culpado | ~mor_culpado | gov_culpada [cnf transformation 8]
+15. 1 <=> gov_culpada [avatar definition]
+19. 2 <=> mor_culpado [avatar definition]
+23. 3 <=> coz_culpado [avatar definition]
+26. 1 | ~2 | ~3 [avatar split clause 13,23,19,15]
+27. 2 [avatar split clause 12,19]
+28. ~1 | ~2 [avatar split clause 10,19,15]
+30. 3 | 1 [avatar split clause 9,15,23]
+s1. ~3 | ~2 | 1 [sat_conversion 26]
+s2. 2 [sat_conversion 27]
+s3. ~2 | ~1 [sat_conversion 28]
+s5. 1 | 3 [sat_conversion 30]
+s6. ~1 [rat s3,s2]
+s7. 3 [rat s5,s6]
+s8. # [rat s1,s6,s2,s7]
+31. $false [avatar sat refutation s8]
+% SZS output end Proof for q1
+% ------------------------------
+% Version: Vampire 5.0.1 (Release build, commit 1b13eaf on 2026-01-18 12:14:50 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.101 s
+% Peak memory usage: 12 MB
+% ------------------------------
+% ------------------------------
