@@ -1,6 +1,13 @@
 % --- DECLARACOES ---
-% Carros: a_br, a_pa, a_sa, b_br, b_pa, b_sa, c_br, c_pa, c_sa
-% Cores: a_cz, a_ve, a_az, b_cz, b_ve, b_az, c_cz, c_ve, c_az
+% Carros de cada pessoa (Arthur=a, Bernardo=b, Cesar=c):
+%   a_br = Arthur tem carro Brasília      | b_br = Bernardo tem carro Brasília  | c_br = Cesar tem carro Brasília
+%   a_pa = Arthur tem carro Parati        | b_pa = Bernardo tem carro Parati    | c_pa = Cesar tem carro Parati
+%   a_sa = Arthur tem carro Santana       | b_sa = Bernardo tem carro Santana   | c_sa = Cesar tem carro Santana
+%
+% Cores de cada pessoa:
+%   a_cz = Arthur tem cor Cinza           | b_cz = Bernardo tem cor Cinza       | c_cz = Cesar tem cor Cinza
+%   a_ve = Arthur tem cor Verde           | b_ve = Bernardo tem cor Verde       | c_ve = Cesar tem cor Verde
+%   a_az = Arthur tem cor Azul            | b_az = Bernardo tem cor Azul        | c_az = Cesar tem cor Azul
 
 % --- AXIOMAS ---
 % Cada pessoa tem exatamente 1 carro

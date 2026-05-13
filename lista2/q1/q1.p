@@ -1,5 +1,8 @@
 % --- DECLARACOES ---
-% Culpabilidade: coz_culpado, gov_culpada, mor_culpado
+% Culpabilidade no crime:
+%   coz_culpado = O cozinheiro é culpado
+%   gov_culpada = A governanta é culpada
+%   mor_culpado = O mordomo é culpado
 
 % --- AXIOMAS ---
 % Se o cozinheiro e inocente, entao a governanta e culpada.

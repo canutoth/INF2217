@@ -1,6 +1,13 @@
 % --- DECLARACOES ---
-% Onde esta a saida: s1, s2, s3
-% Qual mensagem e verdadeira: m1, m2, m3
+% Localização da saída (em qual passagem):
+%   s1 = A saída está na passagem I
+%   s2 = A saída está na passagem II
+%   s3 = A saída está na passagem III
+%
+% Qual mensagem é verdadeira:
+%   m1 = A mensagem I é verdadeira: "A saída está aqui"
+%   m2 = A mensagem II é verdadeira: "A saída não está aqui"
+%   m3 = A mensagem III é verdadeira: "A saída não está na passagem I"
 
 % --- AXIOMAS ---
 % A saida esta em exatamente UMA passagem

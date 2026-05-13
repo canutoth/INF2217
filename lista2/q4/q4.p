@@ -1,6 +1,13 @@
 % --- DECLARACOES ---
-% Quem quebrou: q_j, q_e, q_r
-% Quem diz a verdade: v_j, v_e, v_r
+% Quem quebrou a vidraça:
+%   q_j = João quebrou a vidraça
+%   q_e = Eduardo quebrou a vidraça
+%   q_r = Ricardo quebrou a vidraça
+%
+% Quem diz a verdade:
+%   v_j = João diz a verdade
+%   v_e = Eduardo diz a verdade
+%   v_r = Ricardo diz a verdade
 
 % --- AXIOMAS ---
 % Apenas UM dos tres quebrou a vidraca
