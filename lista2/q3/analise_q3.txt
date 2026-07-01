@@ -1,0 +1,15 @@
+Analise - Questao 3 (Passagens da caverna)
+
+MODELAGEM
+- Dois grupos de atomos: sX = "a saida esta na passagem X" e mX = "a mensagem X e
+  verdadeira".
+- "A saida esta em exatamente uma passagem" e "exatamente uma mensagem e verdadeira" foram
+  codificados com o mesmo padrao de XOR de 3 vias usado nas questoes anteriores.
+- Cada mensagem foi ligada ao seu conteudo por meio de um bicondicional (mX <=> conteudo da
+  mensagem X). Achei essa a forma mais direta de dizer "a mensagem X e verdadeira se e
+  somente se o que ela afirma for verdade", evitando escrever a implicacao manualmente nas
+  duas direcoes.
+
+RESULTADO
+- A conjectura s2 & m3 (saida na passagem II, mensagem III verdadeira) foi confirmada como
+  teorema pelo Vampire.

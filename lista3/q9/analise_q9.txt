@@ -1,0 +1,19 @@
+Analise - Questao 9 (Oxfam)
+
+MODELAGEM
+- Predicados contribui_oxfam(X) e morre_de_fome(X). O axioma traduz literalmente "se
+  ninguem contribui para a Oxfam, entao ha alguem que morre de fome":
+  (~existe X contribui_oxfam(X)) => existe Y morre_de_fome(Y).
+- A conjectura existe X (~contribui_oxfam(X) => morre_de_fome(X)) e, na pratica, uma
+  instancia do "paradoxo do bebedor" (drinker's paradox): em logica classica, uma sentenca
+  do tipo existe x (P(x) -> Q) e sempre satisfeita explorando a vacuidade do condicional
+  material. Se existe alguem que contribui, basta escolher essa pessoa como testemunha (a
+  premissa ~contribui_oxfam(X) fica falsa e a implicacao e vacuamente verdadeira); se
+  ninguem contribui, o axioma garante alguem que morre de fome, que serve de testemunha
+  diretamente.
+- Nao precisei de nenhum axioma extra de dominio nao-vazio; a prova do Vampire usa
+  exatamente essa dicotomia por meio da skolemizacao das duas premissas.
+
+RESULTADO
+- Refutacao encontrada; SZS status Theorem confirma que a conjectura decorre do axioma,
+  evidenciando a natureza "vacua" desse tipo de implicacao existencial.

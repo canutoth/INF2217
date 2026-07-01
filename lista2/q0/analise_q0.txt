@@ -1,0 +1,25 @@
+Analise - Questao 0 (Tres irmas: Ana, Maria e Claudia)
+
+MODELAGEM
+- Trabalhei com um atomo booleano para cada combinacao pessoa-cor (a_az, a_br, a_pr, m_az, ...).
+- "Cada irma veste exatamente uma cor" foi codificado como disjuncao de tres conjuncoes
+  mutuamente exclusivas (uma especie de XOR de 3 vias) em vez de separar em "pelo menos uma"
+  + "no maximo uma": fica mais compacto e cada axioma ja garante sozinho a exclusividade
+  para aquela pessoa.
+- Alem disso inclui os mutex por cor (az_mutex, br_mutex, pr_mutex), garantindo que a mesma
+  cor nao seja usada por duas irmas ao mesmo tempo. E redundante com a restricao "exatamente
+  uma cor por pessoa" somada as demais, mas deixei explicito porque e exatamente essa relacao
+  (bijecao pessoa<->cor) que o enunciado descreve, e ajuda o Vampire a fechar a prova sem
+  precisar inferir a bijecao implicitamente.
+- Para separar "o que a roupa de cada cor diz" de "quem esta vestindo aquela cor", criei os
+  atomos auxiliares diz_az/diz_br/diz_pr = "a pessoa que veste aquela cor fala a verdade
+  [sobre o que foi dito]". Isso desacopla o conteudo da fala (que esta associado a cor, nao
+  a pessoa) da identidade de quem fala, e depois conectei quem-veste-o-que com
+  quem-fala-verdade atraves de ana_fala/mar_fala/cla_fala (ex.: se a_az, entao a_v <=> diz_az).
+- So inclui axiomas de sinceridade para Ana (sempre verdadeira) e Claudia (sempre
+  mentirosa). Nao modelei "Maria as vezes diz a verdade" como axioma, pois essa condicao
+  nao fixa nenhum valor-verdade e nao contribui para a prova.
+
+RESULTADO
+- O Vampire encontrou refutacao (SZS status Theorem) para a conjectura a_pr & m_az & c_br,
+  confirmando que Ana esta de preto, Maria de azul e Claudia de branco.

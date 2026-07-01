@@ -1,0 +1,21 @@
+Analise - Questao 1 (Cozinheiro, governanta e mordomo)
+
+MODELAGEM
+- Tres atomos proposicionais simples: coz_culpado, gov_culpada, mor_culpado.
+- Traducao direta de cada premissa do enunciado: implicacao material para "se o cozinheiro
+  e inocente, entao a governanta e culpada"; XOR (A|B) & ~(A&B) para "ou o mordomo e culpado
+  ou a governanta e culpada, mas nao os dois"; fato direto mor_culpado para "o mordomo nao
+  e inocente".
+
+DECISOES DE DESENVOLVIMENTO
+- Antes de escrever a conjectura, deduzi manualmente (analisando as clausulas) qual das
+  cinco alternativas do enunciado era a correta: como regra2 impoe XOR entre mordomo e
+  governanta, e mor_culpado e fato, conclui-se ~gov_culpada; usando a contrapositiva de
+  regra1 (~gov_culpada => coz_culpado) obtem-se coz_culpado. Isso aponta para a alternativa
+  "o cozinheiro e o mordomo sao os culpados", que virou a conjectura testada no Vampire.
+- Nao modelei as outras quatro alternativas como conjecturas separadas, pois bastava
+  confirmar a que ja havia sido deduzida como consequencia logica das premissas.
+
+RESULTADO
+- Vampire confirmou o teorema (coz_culpado & mor_culpado & ~gov_culpada), validando a
+  deducao manual.

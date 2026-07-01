@@ -1,0 +1,18 @@
+Analise - Questao 6 (Paradoxo do barbeiro)
+
+MODELAGEM
+- Logica de primeira ordem com os predicados homem(X), cidade(X) e barbeia(X,Y).
+- Optei por nao usar uma sorte/dominio separado para "homens da cidade"; em vez disso usei
+  guardas explicitas (homem(X) & cidade(X)) dentro dos quantificadores, ja que a sintaxe fof
+  do TPTP nao tem tipos nativos nesse nivel basico.
+- O axioma reproduz literalmente o enunciado: existe um homem na cidade que barbeia todo
+  homem da cidade que nao se barbeia a si mesmo.
+- A conjectura pede a existencia de um homem na cidade que se barbeia sozinho - a "saida"
+  classica do paradoxo do barbeiro: aplicando o axioma ao proprio barbeiro, so nao ha
+  contradicao se ele proprio se barbear.
+
+RESULTADO
+- Refutacao encontrada (SZS status Theorem). O Vampire prova que, sob a hipotese dada,
+  necessariamente existe alguem que se barbeia (o proprio barbeiro), evitando a contradicao
+  do paradoxo classico "barbeiro barbeia todos que nao se barbeiam a si mesmos" (que so vira
+  contradicao pura sem a restricao a cidade / sem o existencial na frente).

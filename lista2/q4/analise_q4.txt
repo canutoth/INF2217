@@ -1,0 +1,16 @@
+Analise - Questao 4 (Vidraca quebrada)
+
+MODELAGEM
+- Mesmo padrao das questoes anteriores: atomos q_j/q_e/q_r (quem quebrou a vidraca) e
+  v_j/v_e/v_r (quem fala a verdade), com XOR de 3 vias para "so um quebrou" e "so um fala
+  a verdade".
+- O fato "a mae sabia que Eduardo estava mentindo" virou o axioma direto ~v_e.
+- Cada fala foi modelada como bicondicional entre "a pessoa fala a verdade" e "o conteudo do
+  que ela disse" (v_j <=> q_r, v_e <=> q_e, v_r <=> q_e), pelo mesmo motivo da questao 3: o
+  bicondicional captura em uma linha so a equivalencia entre dizer a verdade e o fato
+  afirmado ser verdadeiro.
+- A alternativa (A) do enunciado foi escolhida como conjectura (~v_r & q_r) apos deducao
+  manual previa a partir de ~v_e e do XOR de quem fala a verdade.
+
+RESULTADO
+- Vampire confirmou ~v_r & q_r como teorema: Ricardo mentiu e foi ele quem quebrou a vidraca.

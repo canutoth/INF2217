@@ -1,0 +1,15 @@
+Analise - Questao 2 (Carros de Arthur, Bernardo e Cesar)
+
+MODELAGEM
+- Segui o mesmo padrao de "exatamente um" usado na questao 0: cada pessoa tem exatamente
+  um carro (disjuncao de 3 conjuncoes mutuamente exclusivas) e exatamente uma cor.
+- Diferente da questao 0 (onde o mutex por cor ja bastava), aqui o problema e uma bijecao
+  completa pessoa<->carro e pessoa<->cor, entao precisei incluir tambem os mutex "nenhum
+  item repetido entre pessoas" (br_mutex, pa_mutex, sa_mutex para carros; cz_mutex, ve_mutex,
+  az_mutex para cores). Sem esses mutex extras, o Vampire nao teria como excluir solucoes
+  em que duas pessoas dividem o mesmo carro ou a mesma cor.
+- Os fatos do enunciado (a_cz, c_sa, ~b_ve & ~b_br) foram traduzidos literalmente.
+
+RESULTADO
+- A conjectura com a atribuicao completa (Arthur-Brasilia-Cinza, Bernardo-Parati-Azul,
+  Cesar-Santana-Verde) foi confirmada como teorema pelo Vampire.

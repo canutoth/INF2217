@@ -1,0 +1,20 @@
+Analise - Questao 7 (Cabecas de cavalos sao cabecas de animais)
+
+MODELAGEM
+- Esse e o classico "problema da cabeca do cavalo" (Geach), conhecido por nao ser
+  trivialmente formalizavel em logica de primeira ordem quando "cabeca de X" e tratada como
+  funcao - nesse caso "cavalo e animal" nao implica logicamente "cabeca de cavalo e cabeca
+  de animal" sem lancar mao de logica de segunda ordem ou de um axioma extra de congruencia.
+- Para resolver isso dentro da FOL, modelei "cabeca de" como uma relacao binaria
+  cabeca_de(X,Y) ("X e cabeca de Y") em vez de uma funcao cabeca(Y). Com uma relacao, a
+  conjectura pode repetir cabeca_de(X,Y) tanto na hipotese quanto na conclusao
+  ![X,Y]: (cabeca_de(X,Y) & cavalo(Y)) => (cabeca_de(X,Y) & animal(Y)) o que torna a prova
+  direta a partir de cavalo(Y) => animal(Y), sem precisar de axiomas adicionais sobre a
+  funcao "cabeca".
+- Vale registrar que essa formalizacao e uma simplificacao do problema original: a versao
+  "forte" do problema (com uma funcao cabeca e a exigencia de que ela preserve a propriedade
+  automaticamente) exigiria logica de segunda ordem ou um axioma de substituicao que nao foi
+  incluido aqui.
+
+RESULTADO
+- Vampire confirmou o teorema (SZS status Theorem).

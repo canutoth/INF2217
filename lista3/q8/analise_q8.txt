@@ -1,0 +1,14 @@
+Analise - Questao 8 (Raiz de numero natural nao e fracao)
+
+MODELAGEM
+- Logica de primeira ordem com os predicados quadrado_perfeito(X), natural(X), fracao(X) e
+  a funcao raiz(X) (raiz quadrada de X). Diferente da questao 7, aqui usar uma funcao fez
+  sentido, porque "raiz quadrada" e de fato uma operacao matematica sobre numeros (nao uma
+  relacao arbitraria), e o enunciado nao exige nenhuma propriedade estrutural adicional
+  sobre essa funcao alem do que os tres axiomas ja fornecem.
+- Traducao literal das tres premissas do enunciado; a conjectura generaliza para todo
+  numero natural X (seja ele quadrado perfeito ou nao).
+
+RESULTADO
+- O Vampire prova por resolucao, analisando os dois casos (X e quadrado perfeito / X nao e
+  quadrado perfeito), que a conjectura decorre dos tres axiomas - SZS status Theorem.
